@@ -27,7 +27,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a first-year M.Sc. student in **Embedded Systems** at **KTH Royal Institute of Technology** in Stockholm, Sweden, holding a B.Eng. in Electronic Information Engineering.
+
+My academic and engineering focus spans **Real-Time Systems, Operating Systems, Computer Architecture, and Edge AI**. Currently, I am exploring processor architecture, deterministic software integration with **ROS 2 / BlueOS** in the KTH Robotics Society Submarine team, and hardware-software co-design.
 
 Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
 
