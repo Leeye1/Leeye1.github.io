@@ -1,0 +1,40 @@
+name: Build Dual LaTeX Resumes
+
+on:
+  push:
+    paths:
+      - '_resume/**'
+      - '.github/workflows/build-resume.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build_latex:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile Academic CV
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: academic_cv.tex
+          working_directory: _resume
+
+      - name: Compile Industry Resume
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: industry_resume.tex
+          working_directory: _resume
+
+      - name: Move PDFs to assets and commit
+        run: |
+          mkdir -p assets/pdf
+          cp _resume/academic_cv.pdf assets/pdf/academic_cv.pdf
+          cp _resume/industry_resume.pdf assets/pdf/industry_resume.pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/pdf/academic_cv.pdf assets/pdf/industry_resume.pdf
+          git diff --staged --quiet || git commit -m "chore: update compiled resume PDFs"
+          git push
