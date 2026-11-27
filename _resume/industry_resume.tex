@@ -1,0 +1,49 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[margin=0.6in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+\titleformat{\section}{\normalsize\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\setlist[itemize]{noitemsep, topsep=2pt, leftmargin=1.4em}
+\pagenumbering{gobble}
+
+\begin{document}
+
+\begin{center}
+    {\Large \textbf{Yi Ling}} \\[3pt]
+    Stockholm, Sweden \quad|\quad
+    \href{https://leeye1.github.io}{leeye1.github.io} \quad|\quad
+    \href{https://github.com/Leeye1}{github.com/Leeye1}
+\end{center}
+
+\section{Summary}
+Embedded Systems M.Sc. student at KTH with an Electronic Information Engineering background, specializing in Operating Systems, Computer Architecture, Real-Time Control, and Edge AI deployment.
+
+\section{Education}
+\textbf{KTH Royal Institute of Technology} --- M.Sc. in Embedded Systems \hfill Aug 2026 -- 2028 (Expected) \\
+\textbf{B.Eng. in Electronic Information Engineering} --- Undergraduate Thesis on Closed-Loop Embedded \& AI Control \hfill Jun 2026
+
+\section{Engineering Experience \& Projects}
+\textbf{Submarine Team --- KTH Robotics Society} \hfill 2026 -- Present
+\begin{itemize}
+    \item Built end-to-end simulation pipelines connecting Ground Control Station, BlueOS, and ArduSub firmware.
+    \item Architected ROS 2 integration modules for BlueOS to streamline sensor data routing and autonomous control commands.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Closed-Loop Embedded Aquaculture Control System} \hfill Apr 2026 -- Jun 2026
+\begin{itemize}
+    \item Engineered real-time multi-sensor acquisition (pH, temperature, salinity, dissolved oxygen) and closed-loop actuator control on microcontroller hardware.
+    \item Built local LCD control UI and Node-RED remote monitoring dashboards; benchmarked classical PID/rule-based control against AI-based control policies.
+\end{itemize}
+
+\section{Technical Skills}
+\begin{itemize}
+    \item \textbf{Programming \& OS:} C, C++, Python, Embedded Linux, WSL, ROS / ROS 2, Bash.
+    \item \textbf{Hardware \& Verification:} FPGA (Intel Quartus Prime, Questa), JTAG, ESP32, Raspberry Pi, Arduino.
+    \item \textbf{Development Workflow:} Git, GitHub Actions CI/CD, Docker, Node-RED, LaTeX.
+\end{itemize}
+
+\end{document}
