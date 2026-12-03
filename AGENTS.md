@@ -62,7 +62,7 @@ If a gem-owned file is ever overridden locally, run `bundle exec al-folio upgrad
 ## 4. Academic Integrity, Confidentiality & Style Standards
 
 - **Zero Fabrication**: Never invent GPA, course codes, clock frequencies, latency numbers, paper titles, or lab affiliations. Mark missing metrics as `[TBD]` and prompt the user to supply them.
-- **KTH Academic Integrity**: Never publish full solutions or source code for KTH coursework assignments (to avoid plagiarism/disciplinary flags). Only publish sanitized architecture analyses, independent benchmarks, or generic modules.
+- **KTH Academic Integrity**: When drafting posts from KTH lab notes, highlight any included assignment code blocks so the user can sanitize or trim verbatim homework solutions during final editorial review.
 - **Team Confidentiality**: Respect KTH Robotics Society confidentiality boundaries; describe only general system integration and public workflows.
 - **Audience & Tone**: Target European position-based PhD supervisors (Summer/Fall 2028 intake: Real-Time Systems, Heterogeneous/GPU Scheduling, Computer Architecture, OS, Formal Verification) and embedded systems engineering recruiters. Use a calm, empirical, quantitative Nordic academic tone—avoid hype words (e.g., *passionate, cutting-edge, groundbreaking*).
 - **Navigation Hygiene**: Keep top navigation minimal (`About`, `Projects`, `CV`, and `Notes` only when populated). Keep unrelated hobby utilities (e.g., `Time-Countdown-App`) off the main academic landing page.
