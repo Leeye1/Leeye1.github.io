@@ -1,91 +1,78 @@
-# Agent Guidelines for al-folio (v1.x)
+# Agent Guidelines — Yi Ling's Academic Portfolio & SSOT (`Leeye1.github.io`)
 
-**This file is the authoritative entry point for coding agents working in this repo.** Read it before making any change. It is intentionally short and tool-neutral; it links to the one place each longer-form fact lives.
+**This file is the authoritative entry point for all coding agents working in this repository.** Read it completely before making any change.
 
-`al-folio` v1.x is a **thin Jekyll starter, not a theme**. This repo owns starter wiring, example content, docs, and cross-plugin tests. All runtime — layouts, includes, Sass, Liquid tags, filters, feature JS — lives in versioned gems published under [`al-org-dev`](https://github.com/al-org-dev).
+This repository (`https://github.com/Leeye1/Leeye1.github.io/`) is both:
+1. **Yi Ling's live academic website** (`https://leeye1.github.io/`), built on **`al-folio` v1.x** (where runtime layouts, includes, Sass, and Liquid tags live in versioned gems under `al-org-dev`).
+2. **The Single Source of Truth (SSOT)** for Yi Ling's structured academic background (`_profile/`), technical notes, project documentation, and dual-track LaTeX resumes (`_resume/`).
 
-## Route your change
+---
 
-Find your change on the left; edit only what is on the right.
+## 1. Mandatory Read-First & Sync-After-Edit Protocol
 
-| Your change                                                                                                              | Goes in                                                                                                       |
-| ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
-| Dependency pin, plugin activation, feature flag                                                                          | this repo: `Gemfile` **and** `_config.yml` (both — see below)                                                 |
-| Example/demo content, bibliography, data files                                                                           | this repo: `_pages`, `_posts`, `_projects`, `_news`, `_teachings`, `_books`, `_data`                          |
-| Documentation                                                                                                            | this repo: `docs/` (long-form) or this file (agent rules)                                                     |
-| Cross-plugin integration test, visual parity test                                                                        | this repo: `test/integration_*.sh`, `test/visual/`                                                            |
-| Plugin catalog metadata                                                                                                  | this repo: `_data/featured_plugins.yml`                                                                       |
-| A layout, include, or Sass partial                                                                                       | the owning gem — start with `al_folio_core`                                                                   |
-| A Liquid tag or filter, or what a tag renders                                                                            | the gem that registers it — see the [delegation table](docs/ARCHITECTURE.md#wrapper-to-tag-to-gem-delegation) |
-| Feature behavior (search, math, charts, comments, cookies, icons, CV, distill, analytics, images, newsletter, citations) | that feature's gem — see [`docs/BOUNDARIES.md`](docs/BOUNDARIES.md)                                           |
-| Component/unit test for gem-owned behavior                                                                               | the owning gem, not here                                                                                      |
-| A feature with no existing owner                                                                                         | open a plugin proposal issue first, then a standalone plugin repo                                             |
+### Read-First (Before Any Task)
+Before proposing or making any modification, you MUST read:
+1. `_profile/PROFILE.md` — structured identity, research interests, education, project metrics (`[TBD]` where pending), skills, and gap radar.
+2. `_profile/ASSETS_INDEX.md` — current inventory of website pages, projects, notes, and compiled resume PDFs.
 
-[`docs/BOUNDARIES.md`](docs/BOUNDARIES.md) is the authoritative area-to-gem table. [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) explains how the pieces connect.
+### Sync-After-Edit (Mandatory Loop)
+Whenever you add, modify, or delete content in `_pages/`, `_projects/`, `_posts/`, `_bibliography/`, `_data/`, or `_resume/`:
+1. **Update `_profile/PROFILE.md`**: Sync any new skills, project outcomes, metrics, or positioning updates, and append a dated entry (`YYYY-MM-DD`) to `## Changelog`.
+2. **Update `_profile/ASSETS_INDEX.md`**: Reflect all added, modified, or removed assets.
+3. **Verify Cross-Consistency**: Ensure `_pages/about.md`, `_resume/academic_cv.tex`, and `_resume/industry_resume.tex` remain consistent with `_profile/PROFILE.md`.
 
-## Stop sign
+---
 
-**If your change would create any of these paths in this repo, it belongs in a gem instead:**
+## 2. Route Your Change (User Site + `al-folio` v1.x Architecture)
 
-```
+| Your Change | Target Path in This Repo |
+| :--- | :--- |
+| Personal background, metrics, gap radar, changelog | `_profile/PROFILE.md` and `_profile/ASSETS_INDEX.md` |
+| Agent rules & Antigravity workflows | `AGENTS.md` and `.agent/rules/`, `.agent/workflows/` |
+| Landing page, CV wrapper, navigation pages | `_pages/` (`about.md`, `projects.md`, `cv.md`, etc.) |
+| Featured engineering/research projects & tech notes | `_projects/` and `_posts/` |
+| Bibliography & structured site data | `_bibliography/papers.bib` and `_data/` |
+| Dual-track LaTeX resumes (Academic CV & Industry Resume) | `_resume/academic_cv.tex` and `_resume/industry_resume.tex` |
+| Dependency pin, plugin activation, feature flag, `exclude` | `Gemfile` **and** `_config.yml` (both must agree) |
+| CI/CD deployment & LaTeX build workflows | `.github/workflows/deploy.yml` and `.github/workflows/build-resume.yml` |
+
+### `al-folio` v1.x Stop Sign (Gem Boundaries)
+Do **NOT** create these gem-owned paths in this repo unless explicitly performing a deliberate local override:
+```text
 _layouts/   _includes/   _sass/   _scripts/   assets/tailwind/   tailwind.config.js   assets/webfonts/
 ```
+If a gem-owned file is ever overridden locally, run `bundle exec al-folio upgrade overrides audit` and review `.al-folio-overrides.yml`.
 
-`npm run lint:style-contract` fails CI when any of them exists here, and it also rejects `build:css` / `build:tailwind` npm scripts. Do not add a starter-local Tailwind or CSS build pipeline.
+---
 
-This restriction applies to **this repo only**. A user's own site created from this template _may_ legally shadow gem-owned files — see [local overrides: your site vs. this repo](docs/ARCHITECTURE.md#local-overrides-your-site-vs-this-repo).
+## 3. Silent Failure Modes & Site-Specific Guardrails
 
-## Three failures that produce no error message
+1. **User-Site `baseurl` Rule (CRITICAL)**: Unlike the upstream `al-folio` demo repository (`/al-folio`), this user site is deployed at `https://leeye1.github.io/` with `baseurl: ""` in `_config.yml`. **Never** change `baseurl` to `/al-folio`, and never pass `--baseurl /al-folio` when building this site.
+2. **Features Fail Silently**: In `al-folio` v1.x, a feature renders only when its gem is loaded in `Gemfile`, enabled in `_config.yml`, and opted-in on the page. Otherwise, Liquid tags emit empty strings without errors.
+3. **`Gemfile` and `_config.yml` Must Agree**: Adding or removing a Jekyll plugin requires updating both `Gemfile` (hyphenated repo/gem names) and `_config.yml` (underscored plugin IDs).
+4. **CI/CD & Resume Build Protection**:
+   - Keep `ruby-version: '3.3'` in `.github/workflows/deploy.yml` (required for `ubuntu-26.04` runners).
+   - Do not break `.github/workflows/build-resume.yml`, which compiles `_resume/*.tex` into `assets/pdf/`.
+   - In `_pages/cv.md`, `cv_pdf` MUST remain `academic_cv.pdf` (never `/assets/pdf/academic_cv.pdf`, which causes double-prefix broken links).
+   - Keep `_resume/industry_resume.tex` strictly within **1 page** (`\pagenumbering{gobble}`).
+   - Keep `AGENTS.md`, `.agent/`, and `_profile/` listed under `exclude:` in `_config.yml`.
 
-Read [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md#failure-modes-that-produce-no-error-message) for the full explanation. The short version:
+---
 
-1. **Features fail silently.** A feature renders only when its gem is loaded _and_ its flag is on _and_ the page opts in. Otherwise the Liquid tag emits an empty string — no warning, no error.
-2. **`Gemfile` and `_config.yml` are two lists that must agree.** A plugin in only one of them is inert. Adding or removing a plugin means editing both. Repo dirs use hyphens (`al-folio-core`); gem/plugin ids use underscores (`al_folio_core`).
-3. **This repo's effective baseurl is `/al-folio`.** `_config.yml` already sets it, so a plain `bundle exec jekyll build` is correct — that is what `deploy.yml`, `broken-links-site.yml` and `axe.yml` run. Passing `--baseurl /al-folio` is redundant but harmless; blanking the baseurl out is what renders the site unstyled with broken links. Dev server is at `http://localhost:4000/al-folio/`.
+## 4. Academic Integrity, Confidentiality & Style Standards
 
-## Validated local command set
+- **Zero Fabrication**: Never invent GPA, course codes, clock frequencies, latency numbers, paper titles, or lab affiliations. Mark missing metrics as `[TBD]` and prompt the user to supply them.
+- **KTH Academic Integrity**: Never publish full solutions or source code for KTH coursework assignments (to avoid plagiarism/disciplinary flags). Only publish sanitized architecture analyses, independent benchmarks, or generic modules.
+- **Team Confidentiality**: Respect KTH Robotics Society confidentiality boundaries; describe only general system integration and public workflows.
+- **Audience & Tone**: Target European position-based PhD supervisors (Summer/Fall 2028 intake: Real-Time Systems, Heterogeneous/GPU Scheduling, Computer Architecture, OS, Formal Verification) and embedded systems engineering recruiters. Use a calm, empirical, quantitative Nordic academic tone—avoid hype words (e.g., *passionate, cutting-edge, groundbreaking*).
+- **Navigation Hygiene**: Keep top navigation minimal (`About`, `Projects`, `CV`, and `Notes` only when populated). Keep unrelated hobby utilities (e.g., `Time-Countdown-App`) off the main academic landing page.
 
-Run from the repo root, in this order:
+---
 
+## 5. Local Validation Commands (When Ruby/Node Environment Is Available)
+
+Run from the repository root when testing locally:
 ```bash
-bundle install
-npm ci
-npm run lint:prettier
-npm run lint:style-contract
-bundle exec jekyll build --baseurl /al-folio
-bash test/integration_comments.sh
-bash test/integration_plugin_toggles.sh
-bash test/integration_distill.sh
-bash test/integration_bootstrap_compat.sh
-bash test/integration_upgrade_cli.sh
-bash test/integration_css_minify.sh
-bash test/integration_new_plugins.sh
-npx playwright install chromium webkit
-npm run test:visual
-bundle exec al-folio upgrade audit
-bundle exec al-folio upgrade overrides audit
-bundle exec al-folio upgrade report
-docker compose up -d
-curl -fsS http://127.0.0.1:8080/al-folio/ >/dev/null
-docker compose logs --tail=80
-docker compose down
+npx prettier . --check          # or: npx prettier . --write
+bundle exec jekyll build        # builds with url: [https://leeye1.github.io](https://leeye1.github.io) and baseurl: ""
 ```
-
-All seven `test/integration_*.sh` scripts are gated by `unit-tests.yml`; run the ones your change touches. Docker note: v1 uses `/srv/jekyll/bin/entry_point.sh` and serves from container-local `/tmp/_site` to avoid host bind-mount write deadlocks.
-
-## Before you open a PR
-
-- Keep starter work here; route runtime behavior to the owning plugin repo.
-- Run `npm run lint:prettier` (Prettier with `@shopify/prettier-plugin-liquid`, `printWidth: 150`). `npx prettier . --write` fixes formatting.
-- Keep docs aligned with v1 ownership, and keep each fact in one place — link rather than restate.
-- If you create or keep local overrides of plugin-owned files, run `bundle exec al-folio upgrade overrides audit` and commit `.al-folio-overrides.yml` after review.
-
-## Further reading
-
-- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — how the starter and gems fit together, silent failure modes, the v1 config contract, local overrides.
-- [`docs/BOUNDARIES.md`](docs/BOUNDARIES.md) — authoritative area-to-gem ownership table and PR triage playbook.
-- [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md) — contributor workflow and agent tooling.
-- [`docs/README.md`](docs/README.md) — index of all user and maintainer guides.
-- `.agents/skills/al-folio-bootstrap/SKILL.md` — new-site setup workflow.
-- `.agents/skills/al-folio-v1-migration/SKILL.md` — customized-fork migration and override drift auditing.
-- `.codex/skills` and `.claude/skills` are symlinks to `.agents/skills` for agent-specific discovery.
