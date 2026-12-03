@@ -217,7 +217,7 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
-  - .agent/
+  - .agents/
   - _profile/
   - AGENTS.md
   - al-folio-upgrade-report.md

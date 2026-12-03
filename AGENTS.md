@@ -28,7 +28,7 @@ Whenever you add, modify, or delete content in `_pages/`, `_projects/`, `_posts/
 | Your Change | Target Path in This Repo |
 | :--- | :--- |
 | Personal background, metrics, gap radar, changelog | `_profile/PROFILE.md` and `_profile/ASSETS_INDEX.md` |
-| Agent rules & Antigravity workflows | `AGENTS.md` and `.agent/rules/`, `.agent/workflows/` |
+| Agent rules & Antigravity workflows | `AGENTS.md` and `.agents/rules/`, `.agents/workflows/` |
 | Landing page, CV wrapper, navigation pages | `_pages/` (`about.md`, `projects.md`, `cv.md`, etc.) |
 | Featured engineering/research projects & tech notes | `_projects/` and `_posts/` |
 | Bibliography & structured site data | `_bibliography/papers.bib` and `_data/` |
@@ -55,14 +55,14 @@ If a gem-owned file is ever overridden locally, run `bundle exec al-folio upgrad
    - Do not break `.github/workflows/build-resume.yml`, which compiles `_resume/*.tex` into `assets/pdf/`.
    - In `_pages/cv.md`, `cv_pdf` MUST remain `academic_cv.pdf` (never `/assets/pdf/academic_cv.pdf`, which causes double-prefix broken links).
    - Keep `_resume/industry_resume.tex` strictly within **1 page** (`\pagenumbering{gobble}`).
-   - Keep `AGENTS.md`, `.agent/`, and `_profile/` listed under `exclude:` in `_config.yml`.
+   - Keep `AGENTS.md`, `.agents/`, and `_profile/` listed under `exclude:` in `_config.yml`.
 
 ---
 
 ## 4. Academic Integrity, Confidentiality & Style Standards
 
 - **Zero Fabrication**: Never invent GPA, course codes, clock frequencies, latency numbers, paper titles, or lab affiliations. Mark missing metrics as `[TBD]` and prompt the user to supply them.
-- **KTH Academic Integrity**: When drafting posts from KTH lab notes, highlight any included assignment code blocks so the user can sanitize or trim verbatim homework solutions during final editorial review.
+- **KTH Academic Integrity**: When drafting posts from KTH lab notes, highlight any included assignment code blocks and review all staged lab/robotics images visually so the user can sanitize or trim verbatim homework solutions and sensitive visuals before pushing to GitHub.
 - **Team Confidentiality**: Respect KTH Robotics Society confidentiality boundaries; describe only general system integration and public workflows.
 - **Audience & Tone**: Target European position-based PhD supervisors (Summer/Fall 2028 intake: Real-Time Systems, Heterogeneous/GPU Scheduling, Computer Architecture, OS, Formal Verification) and embedded systems engineering recruiters. Use a calm, empirical, quantitative Nordic academic tone—avoid hype words (e.g., *passionate, cutting-edge, groundbreaking*).
 - **Navigation Hygiene**: Keep top navigation minimal (`About`, `Projects`, `CV`, and `Notes` only when populated). Keep unrelated hobby utilities (e.g., `Time-Countdown-App`) off the main academic landing page.

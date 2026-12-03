@@ -11,10 +11,6 @@ cv:
     - network: LinkedIn
       username: yi-ling-3501ba278
   sections:
-    Contact:
-      - label: Phone
-        details: "+64 727710687"
-
     Research Interests:
       - bullet: Real-time systems, operating systems, computer architecture, hardware/software co-design, and edge AI.
 
@@ -103,12 +99,14 @@ cv:
         details: May 1st Mathematical Modeling Competition.
 
     Technical Skills:
-      - label: Programming
-        details: C, C++, Rust, Python, Java, RISC-V assembly.
-      - label: Embedded systems and hardware
-        details: STM32CubeMX, Keil, ESP32, Raspberry Pi, Arduino, Verilog, Intel Quartus, Questa, JTAG.
-      - label: Systems and tools
-        details: Linux, Git, QEMU, gem5, ROS 2, Docker, Node-RED, Qt, LaTeX.
+      - label: Languages
+        details: C, C++, Rust, Python, Java, SystemVerilog / Verilog, RISC-V assembly, Bash.
+      - label: Systems & Middleware
+        details: Embedded Linux, WSL, ROS / ROS 2, BlueOS, ArduSub, RTOS concepts, QEMU, gem5.
+      - label: Hardware & EDA
+        details: Intel Quartus Prime, Questa, STM32CubeMX, Keil, ESP32-S3, Raspberry Pi, Arduino, JTAG debugging.
+      - label: Formal & Workflow
+        details: Assume-Guarantee Contracts, Design Structure Matrix (DSM), Git, GitHub Actions (CI/CD), Docker, Node-RED, MQTT, LaTeX, Zotero (Better BibTeX).
 
     Languages:
       - label: Mandarin Chinese

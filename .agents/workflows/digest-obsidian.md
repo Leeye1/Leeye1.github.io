@@ -49,5 +49,5 @@ When scanning or traversing `[[wikilinks]]`, **automatically skip** ONLY the fol
 ## 5. SSOT Synchronization (Mandatory Loop)
 Once the user finishes reviewing/editing the post:
 1. Update `_profile/ASSETS_INDEX.md` to register the new `_posts/YYYY-MM-DD-<slug>.md` post and its image directory.
-2. Update `_profile/PROFILE.md` (add newly demonstrated tools/methods under `## 5. Technical Skills`, update `## 6. Portfolio Gap Radar` if applicable, and append a dated entry to `## 7. Changelog`).
+2. Update `_profile/PROFILE.md` (add newly demonstrated tools/methods under `## 6. Technical Skills & Languages`, update `## 7. Portfolio Gap Radar` if applicable, and append a dated entry to `## 8. Changelog`).
 3. Summarize all created/modified files for `git commit`.

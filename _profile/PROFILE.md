@@ -91,8 +91,8 @@ _Last Updated: 2026-12-03_
 ## 6. Technical Skills & Languages
 
 - **Languages**: C, C++, Rust, Python, Java, SystemVerilog / Verilog, RISC-V assembly, Bash
-- **Systems & Middleware**: Embedded Linux, WSL, ROS / ROS 2, BlueOS, ArduSub, RTOS concepts, QEMU, gem5
-- **Hardware & EDA Tools**: Intel Quartus Prime, Questa, STM32CubeMX, Keil, ESP32-S3, Raspberry Pi, Arduino, JTAG debugging
+- **Systems & Middleware**: Embedded Linux, WSL, ROS / ROS 2, BlueOS, ArduSub, FreeRTOS, RTOS concepts, QEMU, gem5
+- **Hardware & EDA Tools**: Intel Quartus Prime, Questa, STM32CubeMX, Keil, ESP32-S3, RP2350, Raspberry Pi, Arduino, JTAG debugging
 - **Formal & System Modeling**: Assume-Guarantee Contracts, Design Structure Matrix (DSM)
 - **Workflow & Research Stack**: Git, GitHub Actions (CI/CD), Docker, Node-RED, MQTT, LaTeX, Zotero (Better BibTeX)
 - **Human Languages**: Mandarin Chinese (Native); English (TOEFL iBT 105: R28 / L29 / S21 / W27)
@@ -105,5 +105,8 @@ _Last Updated: 2026-12-03_
 
 ## 8. Changelog
 
-- **2026-12-03**: Initialized `_profile/PROFILE.md` as the repository Single Source of Truth (SSOT) alongside `AGENTS.md` and `.agent/` workflows.
+- **2026-12-03**: Initialized `_profile/PROFILE.md` as the repository Single Source of Truth (SSOT) alongside `AGENTS.md` and `.agents/` workflows.
 - **2026-12-03**: Completed `/audit-site` cleanup: deleted `al-folio` template leftovers (`_posts/`, `_news/`, `_books/`, `_teachings/`, unused `_pages/`, sample `assets/`, and template `_data/` entries), streamlined navbar to `About / Projects / CV` (keeping `blog`, `publications`, and `repositories` accessible with `nav: false`), fixed `cv_pdf: academic_cv.pdf` in `_pages/cv.md`, rewrote `_pages/about.md` for PhD research positioning, removed `StudyMate Pomodoro Clock`, and back-synced Sichuan University (`B.Sc. in Electrical and Computer Engineering`), CGPA, contact links, publications, awards, and existing projects into `_profile/PROFILE.md`.
+- **2026-12-03**: Executed `/audit-site` meta-audit and SSOT reconciliation: standardized `.agents/` paths across `AGENTS.md`, `_config.yml`, `audit-site.md`, and `_profile/PROFILE.md`; aligned `PROFILE.md` section numbering across workflows; extended `sync-resume.md` to cover `_data/cv.yml` and `assets/json/resume.json`; added `baseurl: ""` warning to `CLAUDE.md`; removed public phone `+64 727710687` and deprecated `Qt` skill while syncing full verified skills into `_data/cv.yml`, `assets/json/resume.json`, `_resume/academic_cv.tex`, and `_resume/industry_resume.tex`; removed empty `_news/`, `_books/`, and `_teachings/` directories; and rebuilt `_profile/ASSETS_INDEX.md` directly from disk.
+- **2026-12-03**: Executed `/digest-obsidian` for KTH IL2235 Lab 2B: drafted `_posts/2026-12-03-rp2350-memory-contention-dijkstra.md` from Obsidian vault notes (`Lab2 Report.md`, `RP2350 Memory.md`, `RP2350 DMA.md`), staged 3 RP2350 architecture figures under `assets/img/posts/2026-12-03-rp2350-memory-contention-dijkstra/`, added `FreeRTOS` and `RP2350` to `## 6. Technical Skills & Languages`, and updated `_profile/ASSETS_INDEX.md` (with `[TBD]` units/baselines flagged for user review prior to enabling `_pages/blog.md`).
+- **2026-12-03**: Completed review and finalized `_posts/2026-12-03-rp2350-memory-contention-dijkstra.md` with verified execution-cycle units and uncontended single-core baselines (`SRAM`: `572,263`; `PSRAM Cached`: `575,558`; `PSRAM Uncached`: `647,877`), enabled `Notes` in the top navbar (`nav: true`, `nav_order: 4` in `_pages/blog.md`), and synced `_profile/PROFILE.md` and `_profile/ASSETS_INDEX.md`.

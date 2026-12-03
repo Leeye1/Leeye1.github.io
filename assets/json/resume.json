@@ -4,7 +4,6 @@
     "label": "M.Sc. Student in Embedded Systems",
     "image": "",
     "email": "ly1379391339@gmail.com",
-    "phone": "+64 727710687",
     "url": "https://leeye1.github.io",
     "summary": "M.Sc. student in Embedded Systems at KTH Royal Institute of Technology. Interested in real-time systems, operating systems, computer architecture, hardware/software co-design, embedded robotics, and edge AI.",
     "location": {
@@ -135,16 +134,30 @@
   ],
   "skills": [
     {
-      "name": "Programming",
-      "keywords": ["C", "C++", "Rust", "Python", "Java", "RISC-V assembly"]
+      "name": "Languages",
+      "keywords": ["C", "C++", "Rust", "Python", "Java", "SystemVerilog / Verilog", "RISC-V assembly", "Bash"]
     },
     {
-      "name": "Embedded systems and hardware",
-      "keywords": ["STM32CubeMX", "Keil", "ESP32", "Raspberry Pi", "Arduino", "Verilog", "Intel Quartus", "Questa", "JTAG"]
+      "name": "Systems & Middleware",
+      "keywords": ["Embedded Linux", "WSL", "ROS / ROS 2", "BlueOS", "ArduSub", "RTOS concepts", "QEMU", "gem5"]
     },
     {
-      "name": "Systems and tools",
-      "keywords": ["Linux", "Git", "QEMU", "gem5", "ROS 2", "Docker", "Node-RED", "Qt", "LaTeX"]
+      "name": "Hardware & EDA Tools",
+      "keywords": ["Intel Quartus Prime", "Questa", "STM32CubeMX", "Keil", "ESP32-S3", "Raspberry Pi", "Arduino", "JTAG debugging"]
+    },
+    {
+      "name": "Formal & Research Workflow",
+      "keywords": [
+        "Assume-Guarantee Contracts",
+        "Design Structure Matrix (DSM)",
+        "Git",
+        "GitHub Actions (CI/CD)",
+        "Docker",
+        "Node-RED",
+        "MQTT",
+        "LaTeX",
+        "Zotero (Better BibTeX)"
+      ]
     }
   ],
   "languages": [
