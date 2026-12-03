@@ -1,25 +1,20 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: M.Sc. student in Embedded Systems at KTH Royal Institute of Technology
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image:
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+  more_info: Stockholm, Sweden
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
   enabled: true
@@ -27,10 +22,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a first-year M.Sc. student in **Embedded Systems** at **KTH Royal Institute of Technology** in Stockholm, Sweden, holding a B.Eng. in Electronic Information Engineering.
+I am an M.Sc. student in **Embedded Systems** at **KTH Royal Institute of Technology** in Stockholm. I completed my bachelor's degree in **Electrical and Computer Engineering** at **Sichuan University** in 2026.
 
-My academic and engineering focus spans **Real-Time Systems, Operating Systems, Computer Architecture, and Edge AI**. Currently, I am exploring processor architecture, deterministic software integration with **ROS 2 / BlueOS** in the KTH Robotics Society Submarine team, and hardware-software co-design.
+My interests include **real-time systems, operating systems, computer architecture, hardware/software co-design, and edge AI**. I am a member of the **KTH Robotics Society Submarine Team**, where I work on software integration across ROS 2, BlueOS, and ArduSub.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My project work ranges from processing-in-memory architecture and RISC-V operating systems to embedded sensing and control. I also co-authored a paper on deep-learning evaluation for Natech event extraction and classification. See my [projects](/projects/), [publications](/publications/), and [CV](/cv/).

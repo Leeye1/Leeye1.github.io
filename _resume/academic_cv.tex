@@ -1,11 +1,11 @@
-\documentclass[11pt,a4paper]{article}
-\usepackage[margin=0.7in]{geometry}
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.65in]{geometry}
 \usepackage[hidelinks]{hyperref}
 \usepackage{enumitem}
 \usepackage{titlesec}
 
 \titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{10pt}{6pt}
+\titlespacing*{\section}{0pt}{9pt}{5pt}
 \setlist[itemize]{noitemsep, topsep=2pt, leftmargin=1.5em}
 
 \begin{document}
@@ -13,46 +13,85 @@
 \begin{center}
     {\LARGE \textbf{Yi Ling}} \\[4pt]
     Stockholm, Sweden \quad|\quad
+    \href{mailto:ly1379391339@gmail.com}{ly1379391339@gmail.com} \quad|\quad
+    +64 727710687 \\[2pt]
     \href{https://leeye1.github.io}{leeye1.github.io} \quad|\quad
-    \href{https://github.com/Leeye1}{github.com/Leeye1}
+    \href{https://github.com/Leeye1}{github.com/Leeye1} \quad|\quad
+    \href{https://www.linkedin.com/in/yi-ling-3501ba278/}{LinkedIn}
 \end{center}
 
 \section{Research Interests}
-Real-Time Systems, Timing Analysis \& Scheduling, Operating Systems, Computer Architecture, Hardware/Software Co-Design, and Edge AI.
+Real-time systems, operating systems, computer architecture, hardware/software co-design, embedded robotics, and edge AI.
 
 \section{Education}
 \textbf{KTH Royal Institute of Technology} \hfill Stockholm, Sweden \\
 \textit{M.Sc. in Embedded Systems} \hfill Aug 2026 -- Present (Expected 2028)
 \begin{itemize}
-    \item Core Coursework: Superscalar Processor Architecture, Operating Systems, Edge AI, Embedded Software.
+    \item Relevant coursework: Superscalar Processor Architecture, Operating Systems, Edge AI, and Embedded Software.
 \end{itemize}
 
-\vspace{4pt}
-\textbf{Bachelor of Engineering in Electronic Information Engineering} \hfill Graduated Jun 2026
+\vspace{3pt}
+\textbf{Sichuan University} \hfill Chengdu, China \\
+\textit{B.Sc. in Electrical and Computer Engineering} \hfill Sep 2022 -- Jun 2026
 \begin{itemize}
-    \item Undergraduate Thesis: \textit{Traditional and AI Design Comparison: A Case Study on Jellyfish Tank} (with Wang Li).
+    \item CGPA: 3.78/4.00; top 29\% in major.
+    \item Undergraduate thesis: \textit{Traditional and AI Design Comparison: A Case Study on Jellyfish Tank}.
+    \item Relevant coursework: Digital Circuits, Data Structures and Algorithms, Embedded Processors, Computer Architecture, and Computer Networks.
 \end{itemize}
 
-\section{Research \& Engineering Projects}
-\textbf{Underwater Robotics Software \& ROS 2 Integration} \hfill 2026 -- Present \\
+\section{Research \& Engineering Experience}
+\textbf{Underwater Robotics Software Integration} \hfill 2026 -- Present \\
 \textit{Submarine Team Member, KTH Robotics Society}
 \begin{itemize}
-    \item Developing software integration bridging a ground control station, ROS / BlueOS middleware, and ArduSub flight-controller firmware in simulation and hardware testing.
-    \item Investigating extending BlueOS capabilities through ROS 2 integration for deterministic telemetry and control.
+    \item Developing integration across a ground control station, ROS 2/BlueOS middleware, and ArduSub flight-controller firmware in simulation and hardware testing.
+    \item Exploring ROS 2 integration with BlueOS for deterministic telemetry and control.
 \end{itemize}
 
-\vspace{4pt}
-\textbf{Automated Closed-Loop Aquaculture Prototype (B.Sc. Thesis)} \hfill Apr 2026 -- Jun 2026
+\section{Selected Projects}
+\textbf{Processing-in-Memory Computer Architecture} \hfill Course project leader
 \begin{itemize}
-    \item Designed and built a multi-sensor real-time monitoring and actuation system tracking pH, temperature, salinity, and dissolved oxygen with Kreisel flow regulation.
-    \item Implemented embedded firmware, local LCD interface, and Node-RED telemetry dashboards; evaluated classical control baselines against AI-driven regulation strategies.
+    \item Designed a processing-in-memory architecture with custom ISA extensions and compiler support; evaluated it in gem5.
+    \item Reported up to 3$\times$ speedup over a baseline on SPEC benchmarks; led a four-person team.
 \end{itemize}
 
-\section{Technical Skills}
+\textbf{rCore Operating System}
 \begin{itemize}
-    \item \textbf{Languages \& Systems:} C, C++, Python, Linux / WSL, ROS / ROS 2, RTOS concepts.
-    \item \textbf{Hardware \& Architecture:} FPGA Design (Quartus Prime, Questa), ESP32, Arduino, Raspberry Pi, JTAG debugging.
-    \item \textbf{Tools:} Git, LaTeX, Node-RED, Docker.
+    \item Implemented batch execution, preemptive scheduling, a simple file system, and inter-process communication in Rust and RISC-V assembly; validated in QEMU.
+\end{itemize}
+
+\textbf{Closed-Loop Jellyfish Tank System} \hfill Apr 2026 -- Jun 2026
+\begin{itemize}
+    \item Built ESP32-S3 firmware for real-time pH, temperature, salinity, and dissolved-oxygen monitoring, closed-loop actuation, and Kreisel flow regulation.
+    \item Implemented a local LCD interface and MQTT telemetry; compared classical control baselines with AI-driven regulation strategies.
+\end{itemize}
+
+\textbf{Intelligent Waste Classification Bin} \hfill Aug 2024 -- Dec 2024
+\begin{itemize}
+    \item Built an automated waste-classification system with bin-full alerts using STM32, Raspberry Pi, GPIO sensors, UART, and a Python monitoring interface.
+\end{itemize}
+
+\textbf{StudyMate Pomodoro Clock}
+\begin{itemize}
+    \item Developed a cross-platform C++/Qt application with task timing and concentration analytics.
+\end{itemize}
+
+\section{Publication}
+Jingjing He, Peiyi Zhao, \textbf{Yi Ling}, Yiyang Cai, Haozhou Gao, and Xiaolong Luo. ``Comprehensive performance evaluation framework for deep learning models in Natech events extraction and classification.'' \textit{Journal of Loss Prevention in the Process Industries}, vol. 99, article 105831, 2026. \href{https://doi.org/10.1016/j.jlp.2025.105831}{doi:10.1016/j.jlp.2025.105831}.
+
+\section{Awards}
+\begin{itemize}
+    \item Excellent Paper Award, 9th International Symposium on Natural Hazard-Triggered Technological Accidents (NATECH 2025), Beijing, 2025.
+    \item Provincial Third Prize, Smart+ Track, Sichuan Undergraduate Engineering Practice and Innovation Ability Competition.
+    \item Provincial Third Prize, Chip Application Track (Southwest Division), 8th National Undergraduate Embedded System and Chip Design Competition.
+    \item Provincial Third Prize, May 1st Mathematical Modeling Competition.
+\end{itemize}
+
+\section{Technical Skills \& Languages}
+\begin{itemize}
+    \item \textbf{Programming:} C, C++, Rust, Python, Java, RISC-V assembly.
+    \item \textbf{Embedded \& hardware:} STM32CubeMX, Keil, ESP32, Raspberry Pi, Arduino, Verilog, Intel Quartus, Questa, JTAG.
+    \item \textbf{Systems \& tools:} Linux, Git, QEMU, gem5, ROS 2, Docker, Node-RED, Qt, LaTeX.
+    \item \textbf{Languages:} Mandarin Chinese (native); English (TOEFL iBT 105: Reading 28, Listening 29, Speaking 21, Writing 27).
 \end{itemize}
 
 \end{document}

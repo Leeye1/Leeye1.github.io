@@ -1,189 +1,121 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
+  name: Yi Ling
+  headline: M.Sc. Student in Embedded Systems
+  location: Stockholm, Sweden
+  email: ly1379391339@gmail.com
+  website: https://leeye1.github.io
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: Leeye1
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
-
+      username: yi-ling-3501ba278
   sections:
+    Contact:
+      - label: Phone
+        details: "+64 727710687"
+
+    Research Interests:
+      - bullet: Real-time systems, operating systems, computer architecture, hardware/software co-design, and edge AI.
+
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: KTH Royal Institute of Technology
+        area: Embedded Systems
+        degree: M.Sc.
+        start_date: 2026-08
+        end_date: present
+        location: Stockholm, Sweden
+        summary: Expected graduation in 2028.
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+          - Core coursework includes superscalar processor architecture, operating systems, edge AI, and embedded software.
+      - institution: Sichuan University
+        area: Electrical and Computer Engineering
+        degree: BSc
+        start_date: 2022-09
+        end_date: 2026-06
+        location: Chengdu, China
         highlights:
-          - Description 1.
-          - Description 2.
+          - CGPA 3.78/4.00; top 29% in major.
+          - "Undergraduate thesis: Traditional and AI Design Comparison: A Case Study on Jellyfish Tank."
+          - Core coursework included digital circuits, data structures and algorithms, embedded processors, computer architecture, and computer networks.
 
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+    Research and Engineering Experience:
+      - company: KTH Robotics Society, Submarine Team
+        position: Team Member, Underwater Robotics Software Integration
+        start_date: 2026
+        end_date: present
+        location: Stockholm, Sweden
         highlights:
-          - Relativity
-          - Description 2.
+          - Developing integration across a ground control station, ROS 2/BlueOS middleware, and ArduSub flight-controller firmware in simulation and hardware testing.
+          - Exploring ROS 2 integration with BlueOS for deterministic telemetry and control.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+    Selected Projects:
+      - name: Processing-in-Memory Computer Architecture
+        summary: Course project leader; Python, gem5, custom ISA design.
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+          - Designed a processing-in-memory architecture with ISA extensions and compiler support.
+          - Evaluated the architecture in gem5, reporting up to 3x speedup over a baseline on SPEC benchmarks.
+          - Led a four-person team in architecture design, workflow documentation, and technical reporting.
+      - name: rCore Operating System
+        summary: UNIX-like operating system project; Rust, C, RISC-V assembly, and QEMU.
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+          - Implemented batch execution, preemptive scheduling, a simple file system, and inter-process communication.
+          - Validated the system in QEMU.
+      - name: Automated Closed-Loop Jellyfish Tank System
+        date: Apr 2026 - Jun 2026
+        start_date: 2026-04
+        end_date: 2026-06
+        summary: Undergraduate thesis project; ESP32-S3, embedded C, sensors, and MQTT.
+        highlights:
+          - Built real-time monitoring for pH, temperature, salinity, and dissolved oxygen, with closed-loop actuator control and Kreisel flow regulation.
+          - Implemented embedded firmware, a local LCD interface, and telemetry dashboards; compared classical control baselines with AI-driven regulation strategies.
+      - name: Intelligent Waste Classification Bin
+        date: Aug 2024 - Dec 2024
+        start_date: 2024-08
+        end_date: 2024-12
+        summary: Team project; STM32CubeMX, C, Python, and Raspberry Pi.
+        highlights:
+          - Built an automated waste-classification system with bin-full alerts.
+          - Integrated GPIO sensors and UART communication with a Python monitoring interface.
+      - name: StudyMate Pomodoro Clock
+        summary: Independent cross-platform desktop project; C++ and Qt.
+        highlights:
+          - Developed a task timer and concentration analytics for time-management workflows.
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: Comprehensive performance evaluation framework for deep learning models in Natech events extraction and classification
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - Jingjing He
+          - Peiyi Zhao
+          - "*Yi Ling*"
+          - Yiyang Cai
+          - Haozhou Gao
+          - Xiaolong Luo
+        journal: Journal of Loss Prevention in the Process Industries, 99, 105831
+        date: 2026-01
+        doi: 10.1016/j.jlp.2025.105831
+        url: https://doi.org/10.1016/j.jlp.2025.105831
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+    Awards:
+      - label: Excellent Paper Award (2025)
+        details: 9th International Symposium on Natural Hazard-Triggered Technological Accidents (NATECH 2025), Beijing, China.
+      - label: Provincial Third Prize, Smart+ Track
+        details: Sichuan Undergraduate Engineering Practice and Innovation Ability Competition; intelligent waste-classification project.
+      - label: Provincial Third Prize, Chip Application Track (Southwest Division)
+        details: 8th National Undergraduate Embedded System and Chip Design Competition.
+      - label: Provincial Third Prize
+        details: May 1st Mathematical Modeling Competition.
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+    Technical Skills:
+      - label: Programming
+        details: C, C++, Rust, Python, Java, RISC-V assembly.
+      - label: Embedded systems and hardware
+        details: STM32CubeMX, Keil, ESP32, Raspberry Pi, Arduino, Verilog, Intel Quartus, Questa, JTAG.
+      - label: Systems and tools
+        details: Linux, Git, QEMU, gem5, ROS 2, Docker, Node-RED, Qt, LaTeX.
 
     Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - label: Mandarin Chinese
+        details: Native.
+      - label: English
+        details: TOEFL iBT 105 (Reading 28, Listening 29, Speaking 21, Writing 27).
