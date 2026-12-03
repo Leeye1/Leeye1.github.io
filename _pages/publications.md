@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/
 title: Publications
 description: Peer-reviewed publications and research outputs.
-nav: true
+nav: false
 nav_order: 2
 ---
 

@@ -77,10 +77,6 @@ cv:
         highlights:
           - Built an automated waste-classification system with bin-full alerts.
           - Integrated GPIO sensors and UART communication with a Python monitoring interface.
-      - name: StudyMate Pomodoro Clock
-        summary: Independent cross-platform desktop project; C++ and Qt.
-        highlights:
-          - Developed a task timer and concentration analytics for time-management workflows.
 
     Publications:
       - title: Comprehensive performance evaluation framework for deep learning models in Natech events extraction and classification

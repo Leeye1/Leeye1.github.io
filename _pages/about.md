@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: M.Sc. student in Embedded Systems at KTH Royal Institute of Technology
+subtitle: M.Sc. Student in Embedded Systems, KTH Royal Institute of Technology
 
 profile:
   align: right
@@ -17,13 +17,19 @@ announcements:
   enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
+  scrollable: true
+  limit: 3
 ---
 
-I am an M.Sc. student in **Embedded Systems** at **KTH Royal Institute of Technology** in Stockholm. I completed my bachelor's degree in **Electrical and Computer Engineering** at **Sichuan University** in 2026.
+I am a first-year M.Sc. student in **Embedded Systems** at **KTH Royal Institute of Technology** in Stockholm (expected June 2028), following my B.Sc. in Electrical and Computer Engineering at Sichuan University (2026).
 
-My interests include **real-time systems, operating systems, computer architecture, hardware/software co-design, and edge AI**. I am a member of the **KTH Robotics Society Submarine Team**, where I work on software integration across ROS 2, BlueOS, and ArduSub.
+My research focuses on **deterministic timing and predictability across hardware, OS, and heterogeneous compute stacks**, specifically:
 
-My project work ranges from processing-in-memory architecture and RISC-V operating systems to embedded sensing and control. I also co-authored a paper on deep-learning evaluation for Natech event extraction and classification. See my [projects](/projects/), [publications](/publications/), and [CV](/cv/).
+- **Real-Time Systems & Timing Analysis**: end-to-end task-chain latency, worst-case timing behavior, and scheduling.
+- **Heterogeneous & Embedded GPU Scheduling**: predictable execution and resource isolation for real-time edge workloads.
+- **Computer Architecture & Formal Verification**: RISC-V microarchitecture, hardware/software co-design, assume-guarantee contracts, and lightweight model checking (e.g., CBMC / UPPAAL).
+
+Currently, I work on software integration and deterministic telemetry pipelines across ROS 2, BlueOS, and ArduSub as a member of the **KTH Robotics Society Submarine Team**, alongside academic systems work spanning superscalar RISC-V pipelines, Rust-based OS kernels, and closed-loop embedded control.
+
+Explore my [Projects](/projects/) and [Curriculum Vitae](/cv/).

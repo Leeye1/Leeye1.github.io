@@ -1,9 +1,9 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
+title: Repositories
 description: Selected public repositories from my GitHub profile.
-nav: true
+nav: false
 nav_order: 4
 ---
 

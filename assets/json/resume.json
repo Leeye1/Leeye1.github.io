@@ -101,12 +101,6 @@
         "Integrated GPIO sensors and UART communication with a Python monitoring interface."
       ],
       "keywords": ["STM32", "Embedded Systems", "Python"]
-    },
-    {
-      "name": "StudyMate Pomodoro Clock",
-      "description": "Independent cross-platform desktop project in C++ and Qt.",
-      "highlights": ["Developed a task timer and concentration analytics for time-management workflows."],
-      "keywords": ["C++", "Qt", "Desktop Applications"]
     }
   ],
   "publications": [
