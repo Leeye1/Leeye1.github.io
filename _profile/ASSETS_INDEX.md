@@ -1,6 +1,6 @@
 # ASSETS_INDEX.md — Repository & Site Asset Inventory
 
-_Last Updated: 2026-12-03_
+_Last Updated: 2026-12-05_
 
 ## 1. Core Control, Rules, Workflows & SSOT (Excluded from Jekyll Build)
 
@@ -47,6 +47,8 @@ _Last Updated: 2026-12-03_
 - `_data/citations.yml`, `_data/coauthors.yml`, `_data/venues.yml` — Clean empty YAML maps (`{}`).
 - `_posts/2026-12-03-rp2350-memory-contention-dijkstra.md` — Published technical blog post analyzing dual-core memory contention (XIP cache, QMI, DMA) on RP2350 (IL2235 Lab 2B; baselines and cycle units verified).
 - `assets/img/posts/2026-12-03-rp2350-memory-contention-dijkstra/` — Staged RP2350 figures (`fig1-rp2350-bus-memory-architecture.png`, `fig2-rp2350-xip-cache-subsystem.png`, `fig3-rp2350-dma-architecture.png`).
+- `_posts/2026-12-05-riscv-branch-target-prediction.md` — Published technical blog post analyzing 1-bit and 2-bit RISC-V Branch Target Buffers (2–512 entries) on an RV32I 5-stage pipeline (IS2202 Advanced Project on DE10-Lite FPGA with `starfield.bin`: IPC, $F_{\max}$, MIPS throughput, critical path, and logic-cell scaling).
+- `assets/img/posts/2026-12-05-riscv-branch-target-prediction/` — Staged BTB figures (`fig1-unrolling-motivation.png`, `fig2-bht-pipeline-architecture.png`, `fig3-btb-pipeline-integration.png`, `fig4-btb-lookup-structure.png`, `fig5-2bit-saturating-counter.png`, `fig6-btb-performance-scaling.png`, `fig7-btb-resource-scaling.png`, `fig8-btb-performance-area-tradeoff.png`).
 - _Removed empty collection directories (2026-12-03)_: `_news/`, `_books/`, `_teachings/`.
 
 ## 5. External Repositories

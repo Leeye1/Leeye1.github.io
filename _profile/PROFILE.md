@@ -1,6 +1,6 @@
 # PROFILE.md — Single Source of Truth (SSOT)
 
-_Last Updated: 2026-12-03_
+_Last Updated: 2026-12-05_
 
 ## 1. Identity & Positioning
 
@@ -47,8 +47,8 @@ _Last Updated: 2026-12-03_
 ### 4.2 Dual-Issue Superscalar RISC-V Processor Pipeline
 
 - **Context**: KTH Core Course Project (Fall 2026)
-- **Summary**: Designed and verified a dual-issue superscalar RISC-V processor pipeline in SystemVerilog using Questa for waveform/functional simulation. Applied Design Structure Matrix (DSM) and Assume-Guarantee Contracts to analyze module coupling and microarchitectural timing contracts.
-- **Quantified Metrics**: Supported ISA subset `[TBD]` | Critical path frequency `[TBD]` | IPC gain over single-issue `[TBD]`
+- **Summary**: Designed and verified a dual-issue superscalar RISC-V processor pipeline in SystemVerilog using Questa for waveform/functional simulation, and completed an IS2202 Advanced Project evaluating 1-bit and 2-bit Branch Target Buffers (2–512 entries) on the 5-stage RV32I baseline synthesized for the DE10-Lite FPGA in Intel Quartus Prime (`starfield.bin` benchmark). Applied Design Structure Matrix (DSM) and Assume-Guarantee Contracts to analyze module coupling and microarchitectural timing contracts.
+- **Quantified Metrics**: Supported ISA subset `RV32I` (plus custom `selb` extension experiments) | Single-issue baseline `61.32 MHz` / `0.756` IPC / `46.36 MIPS` (`3,863` LCs) | Peak BTB throughput `50.21 MIPS` at `64`-entry 2-bit BTB (`0.908` IPC, `55.30 MHz`, `6,007` LCs, `starfield.bin` on DE10-Lite) | Dual-issue critical path frequency `[TBD]` | Dual-issue IPC gain over single-issue: up to `1.247×` (`crc32` unrolled: `0.960 -> 1.197`) and `1.101×` (`crc32` non-unrolled: `0.816 -> 0.899`)
 - **Boundary**: Do not publish full KTH assignment solution code; public repo/notes focus on sanitized architecture diagrams, verification methodology, and benchmark analysis.
 
 ### 4.3 Processing-in-Memory Computer Architecture
@@ -92,7 +92,7 @@ _Last Updated: 2026-12-03_
 
 - **Languages**: C, C++, Rust, Python, Java, SystemVerilog / Verilog, RISC-V assembly, Bash
 - **Systems & Middleware**: Embedded Linux, WSL, ROS / ROS 2, BlueOS, ArduSub, FreeRTOS, RTOS concepts, QEMU, gem5
-- **Hardware & EDA Tools**: Intel Quartus Prime, Questa, STM32CubeMX, Keil, ESP32-S3, RP2350, Raspberry Pi, Arduino, JTAG debugging
+- **Hardware & EDA Tools**: Intel Quartus Prime, Questa, DE10-Lite FPGA, STM32CubeMX, Keil, ESP32-S3, RP2350, Raspberry Pi, Arduino, JTAG debugging
 - **Formal & System Modeling**: Assume-Guarantee Contracts, Design Structure Matrix (DSM)
 - **Workflow & Research Stack**: Git, GitHub Actions (CI/CD), Docker, Node-RED, MQTT, LaTeX, Zotero (Better BibTeX)
 - **Human Languages**: Mandarin Chinese (Native); English (TOEFL iBT 105: R28 / L29 / S21 / W27)
@@ -110,3 +110,4 @@ _Last Updated: 2026-12-03_
 - **2026-12-03**: Executed `/audit-site` meta-audit and SSOT reconciliation: standardized `.agents/` paths across `AGENTS.md`, `_config.yml`, `audit-site.md`, and `_profile/PROFILE.md`; aligned `PROFILE.md` section numbering across workflows; extended `sync-resume.md` to cover `_data/cv.yml` and `assets/json/resume.json`; added `baseurl: ""` warning to `CLAUDE.md`; removed public phone `+64 727710687` and deprecated `Qt` skill while syncing full verified skills into `_data/cv.yml`, `assets/json/resume.json`, `_resume/academic_cv.tex`, and `_resume/industry_resume.tex`; removed empty `_news/`, `_books/`, and `_teachings/` directories; and rebuilt `_profile/ASSETS_INDEX.md` directly from disk.
 - **2026-12-03**: Executed `/digest-obsidian` for KTH IL2235 Lab 2B: drafted `_posts/2026-12-03-rp2350-memory-contention-dijkstra.md` from Obsidian vault notes (`Lab2 Report.md`, `RP2350 Memory.md`, `RP2350 DMA.md`), staged 3 RP2350 architecture figures under `assets/img/posts/2026-12-03-rp2350-memory-contention-dijkstra/`, added `FreeRTOS` and `RP2350` to `## 6. Technical Skills & Languages`, and updated `_profile/ASSETS_INDEX.md` (with `[TBD]` units/baselines flagged for user review prior to enabling `_pages/blog.md`).
 - **2026-12-03**: Completed review and finalized `_posts/2026-12-03-rp2350-memory-contention-dijkstra.md` with verified execution-cycle units and uncontended single-core baselines (`SRAM`: `572,263`; `PSRAM Cached`: `575,558`; `PSRAM Uncached`: `647,877`), enabled `Notes` in the top navbar (`nav: true`, `nav_order: 4` in `_pages/blog.md`), and synced `_profile/PROFILE.md` and `_profile/ASSETS_INDEX.md`.
+- **2026-12-05**: Executed `/digest-obsidian` for KTH IS2202 Advanced Project (RISC-V Branch Target Prediction): finalized `_posts/2026-12-05-riscv-branch-target-prediction.md` from Obsidian notes (`RISCV Branch Target Prediction.md`, `branch-prediction buffer.md`, `RISCV Pipeline Processor Example.md`) and Quartus synthesis/IPC spreadsheet data (2–512 entry 1-bit & 2-bit BTB sweep on DE10-Lite FPGA with `starfield.bin`), staged 8 approved figures under `assets/img/posts/2026-12-05-riscv-branch-target-prediction/`, kept verified SystemVerilog snippets, updated Section 4.2 (`RV32I`, BTB synthesis metrics, and Lab 1 vs. Lab 2 IPC comparison) and Section 6 (`DE10-Lite FPGA`), and synced `_profile/ASSETS_INDEX.md`.
