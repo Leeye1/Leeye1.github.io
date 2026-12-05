@@ -1,11 +1,11 @@
 \documentclass[10pt,a4paper]{article}
-\usepackage[margin=0.65in]{geometry}
+\usepackage[margin=0.6in]{geometry}
 \usepackage[hidelinks]{hyperref}
 \usepackage{enumitem}
 \usepackage{titlesec}
 
 \titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{9pt}{5pt}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
 \setlist[itemize]{noitemsep, topsep=2pt, leftmargin=1.5em}
 
 \begin{document}
@@ -20,61 +20,68 @@
 \end{center}
 
 \section{Research Interests}
-Real-time systems, operating systems, computer architecture, hardware/software co-design, embedded robotics, and edge AI.
+Real-time systems and timing analysis (WCET/WCRT, task-chain latency, scheduling); heterogeneous computing and real-time GPU scheduling; computer architecture and hardware/software co-design (RISC-V microarchitecture, superscalar pipelines, processing-in-memory); operating systems and formal verification (RTOS, Embedded Linux, model checking with CBMC / UPPAAL, assume-guarantee contracts).
 
 \section{Education}
 \textbf{KTH Royal Institute of Technology} \hfill Stockholm, Sweden \\
-\textit{M.Sc. in Embedded Systems} \hfill Aug 2026 -- Present (Expected 2028)
+\textit{M.Sc. in Embedded Systems} \hfill Aug 2026 -- Expected Jun 2028
 \begin{itemize}
-    \item Relevant coursework: Superscalar Processor Architecture, Operating Systems, Edge AI, and Embedded Software.
+    \item Core coursework: Superscalar Processor Architecture, Operating Systems, Edge AI, Embedded Software.
+    \item Methods applied: Design Structure Matrix (DSM), Assume-Guarantee Contracts.
 \end{itemize}
 
 \vspace{3pt}
 \textbf{Sichuan University} \hfill Chengdu, China \\
 \textit{B.Sc. in Electrical and Computer Engineering} \hfill Sep 2022 -- Jun 2026
 \begin{itemize}
-    \item CGPA: 3.78/4.00; top 29\% in major.
+    \item CGPA: 3.78/4.00 (top 29\% in major).
     \item Undergraduate thesis: \textit{Traditional and AI Design Comparison: A Case Study on Jellyfish Tank}.
-    \item Relevant coursework: Digital Circuits, Data Structures and Algorithms, Embedded Processors, Computer Architecture, and Computer Networks.
+    \item Core coursework: Digital Circuits, Data Structures and Algorithms, Embedded Processors, Computer Architecture, Computer Networks.
 \end{itemize}
 
 \section{Research \& Engineering Experience}
-\textbf{Underwater Robotics Software Integration} \hfill 2026 -- Present \\
+\textbf{Underwater Robotics Software \& ROS 2 Integration} \hfill 2026 -- Present \\
 \textit{Submarine Team Member, KTH Robotics Society}
 \begin{itemize}
-    \item Developing integration across a ground control station, ROS 2/BlueOS middleware, and ArduSub flight-controller firmware in simulation and hardware testing.
-    \item Exploring ROS 2 integration with BlueOS for deterministic telemetry and control.
+    \item Developing simulation and hardware-in-the-loop integration across Ground Control Station, ROS 2 / BlueOS middleware, and ArduSub flight-controller firmware.
+    \item Investigating ROS 2 extensions for BlueOS to support deterministic telemetry and autonomous control.
 \end{itemize}
 
 \section{Selected Projects}
+\textbf{Dual-Issue Superscalar RISC-V Pipeline \& Branch Target Prediction} \hfill Fall 2026
+\begin{itemize}
+    \item Designed and verified a dual-issue superscalar RV32I processor pipeline in SystemVerilog (Questa), applying DSM and Assume-Guarantee Contracts; achieved up to 1.247$\times$ IPC gain over single-issue on unrolled benchmarks (\texttt{crc32}: 0.960 $\rightarrow$ 1.197).
+    \item Implemented and synthesized 1-bit and 2-bit Branch Target Buffers (2--512 entries) on a DE10-Lite FPGA in Intel Quartus Prime (\texttt{starfield.bin}), reaching 50.21 MIPS peak throughput at 64 entries (0.908 IPC, 55.30 MHz, 6,007 LCs vs.\ 46.36 MIPS / 61.32 MHz baseline).
+\end{itemize}
+
 \textbf{Processing-in-Memory Computer Architecture} \hfill Course project leader
 \begin{itemize}
-    \item Designed a processing-in-memory architecture with custom ISA extensions and compiler support; evaluated it in gem5.
-    \item Reported up to 3$\times$ speedup over a baseline on SPEC benchmarks; led a four-person team.
+    \item Designed a processing-in-memory (PIM) architecture with custom ISA extensions and compiler support; evaluated in gem5.
+    \item Reported up to 3$\times$ speedup over baseline on SPEC benchmarks; led a four-person team in architecture design and reporting.
 \end{itemize}
 
 \textbf{rCore Operating System}
 \begin{itemize}
-    \item Implemented batch execution, preemptive scheduling, a simple file system, and inter-process communication in Rust and RISC-V assembly; validated in QEMU.
+    \item Implemented a UNIX-like OS kernel in Rust, C, and RISC-V assembly supporting batch execution, preemptive scheduling, a simple file system, and IPC; validated in QEMU.
 \end{itemize}
 
-\textbf{Closed-Loop Jellyfish Tank System} \hfill Apr 2026 -- Jun 2026
+\textbf{Automated Closed-Loop Smart Aquaculture Prototype (B.Sc. Thesis)} \hfill Apr 2026 -- Jun 2026
 \begin{itemize}
-    \item Built ESP32-S3 firmware for real-time pH, temperature, salinity, and dissolved-oxygen monitoring, closed-loop actuation, and Kreisel flow regulation.
-    \item Implemented a local LCD interface and MQTT telemetry; compared classical control baselines with AI-driven regulation strategies.
+    \item Built ESP32-S3 firmware (RS485/Modbus, ADC, MQTT) for real-time pH, temperature, salinity, and dissolved-oxygen monitoring, closed-loop actuation, and Kreisel flow regulation.
+    \item Implemented a local LCD UI and Node-RED dashboards; evaluated classical PID/rule-based baselines against AI-driven regulation strategies.
 \end{itemize}
 
 \textbf{Intelligent Waste Classification Bin} \hfill Aug 2024 -- Dec 2024
 \begin{itemize}
-    \item Built an automated waste-classification system with bin-full alerts using STM32, Raspberry Pi, GPIO sensors, UART, and a Python monitoring interface.
+    \item Built an automated waste-classification system with bin-full alerts using STM32CubeMX, C, Python, Raspberry Pi, GPIO sensors, and UART.
 \end{itemize}
 
 \section{Publication}
-Jingjing He, Peiyi Zhao, \textbf{Yi Ling}, Yiyang Cai, Haozhou Gao, and Xiaolong Luo. ``Comprehensive performance evaluation framework for deep learning models in Natech events extraction and classification.'' \textit{Journal of Loss Prevention in the Process Industries}, vol. 99, article 105831, 2026. \href{https://doi.org/10.1016/j.jlp.2025.105831}{doi:10.1016/j.jlp.2025.105831}.
+Jingjing He, Peiyi Zhao, \textbf{Yi Ling}, Yiyang Cai, Haozhou Gao, and Xiaolong Luo. ``Comprehensive performance evaluation framework for deep learning models in Natech events extraction and classification.'' \textit{Journal of Loss Prevention in the Process Industries}, vol. 99, article 105831, Jan 2026. \href{https://doi.org/10.1016/j.jlp.2025.105831}{doi:10.1016/j.jlp.2025.105831}.
 
 \section{Awards}
 \begin{itemize}
-    \item Excellent Paper Award, 9th International Symposium on Natural Hazard-Triggered Technological Accidents (NATECH 2025), Beijing, 2025.
+    \item Excellent Paper Award, 9th International Symposium on Natural Hazard-Triggered Technological Accidents (NATECH 2025), Beijing, China.
     \item Provincial Third Prize, Smart+ Track, Sichuan Undergraduate Engineering Practice and Innovation Ability Competition.
     \item Provincial Third Prize, Chip Application Track (Southwest Division), 8th National Undergraduate Embedded System and Chip Design Competition.
     \item Provincial Third Prize, May 1st Mathematical Modeling Competition.
@@ -83,8 +90,8 @@ Jingjing He, Peiyi Zhao, \textbf{Yi Ling}, Yiyang Cai, Haozhou Gao, and Xiaolong
 \section{Technical Skills \& Languages}
 \begin{itemize}
     \item \textbf{Languages:} C, C++, Rust, Python, Java, SystemVerilog / Verilog, RISC-V assembly, Bash.
-    \item \textbf{Systems \& Middleware:} Embedded Linux, WSL, ROS / ROS 2, BlueOS, ArduSub, RTOS concepts, QEMU, gem5.
-    \item \textbf{Hardware \& EDA Tools:} Intel Quartus Prime, Questa, STM32CubeMX, Keil, ESP32-S3, Raspberry Pi, Arduino, JTAG debugging.
+    \item \textbf{Systems \& Middleware:} Embedded Linux, WSL, ROS / ROS 2, BlueOS, ArduSub, FreeRTOS, RTOS concepts, QEMU, gem5.
+    \item \textbf{Hardware \& EDA Tools:} Intel Quartus Prime, Questa, DE10-Lite FPGA, STM32CubeMX, Keil, ESP32-S3, RP2350, Raspberry Pi, Arduino, JTAG debugging.
     \item \textbf{Formal Modeling \& Workflow:} Assume-Guarantee Contracts, Design Structure Matrix (DSM), Git, GitHub Actions (CI/CD), Docker, Node-RED, MQTT, LaTeX, Zotero (Better BibTeX).
     \item \textbf{Human Languages:} Mandarin Chinese (native); English (TOEFL iBT 105: Reading 28, Listening 29, Speaking 21, Writing 27).
 \end{itemize}

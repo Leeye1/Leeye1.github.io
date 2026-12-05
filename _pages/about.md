@@ -6,7 +6,7 @@ subtitle: M.Sc. Student in Embedded Systems, KTH Royal Institute of Technology
 
 profile:
   align: right
-  image:
+  image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: Stockholm, Sweden
 

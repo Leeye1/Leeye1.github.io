@@ -17,7 +17,7 @@ _Last Updated: 2026-12-05_
 
 ## 2. Public Website Pages (`_pages/`)
 
-- `_pages/about.md` — Main landing page (`https://leeye1.github.io/`), PhD research positioning (`latest_posts.enabled: false`, `selected_papers: true`).
+- `_pages/about.md` — Main landing page (`https://leeye1.github.io/`), PhD research positioning (`profile.image: prof_pic.jpg`, `latest_posts.enabled: false`, `selected_papers: true`).
 - `_pages/projects.md` — Projects showcase page (`nav: true`, `nav_order: 2`, `title: Projects`).
 - `_pages/cv.md` — CV viewer page (`nav: true`, `nav_order: 3`, `cv_pdf: academic_cv.pdf`, `cv_format: rendercv`).
 - `_pages/blog.md` — Notes/Blog page (`nav: true`, `nav_order: 4`, `/blog/`, `title: Notes`); enabled in navbar with the RP2350 memory contention post.
@@ -27,10 +27,10 @@ _Last Updated: 2026-12-05_
 
 ## 3. Dual-Track LaTeX Resumes & CV Data (`_resume/`, `_data/`, `assets/`)
 
-- `_resume/academic_cv.tex` -> `assets/pdf/academic_cv.pdf` (Academic CV, 1–2 pages; synced with `PROFILE.md`, phone removed, full verified skills; PDF rebuilt by `.github/workflows/build-resume.yml` on push to `_resume/**`).
-- `_resume/industry_resume.tex` -> `assets/pdf/industry_resume.pdf` (Industry Resume, strictly 1 page; synced with `PROFILE.md` skills; PDF rebuilt by `.github/workflows/build-resume.yml` on push to `_resume/**`).
-- `_data/cv.yml` — RenderCV source driving `/cv/` web view (synced with `PROFILE.md`, phone removed, `Qt` removed, full verified skills).
-- `assets/json/resume.json` — JSON Resume data (synced with `PROFILE.md`, phone removed, `Qt` removed, full verified skills).
+- `_resume/academic_cv.tex` -> `assets/pdf/academic_cv.pdf` (Academic CV, 1–2 pages; synced with `PROFILE.md` including `FreeRTOS`, `RP2350`, `DE10-Lite FPGA`, updated `Research Interests`, and Dual-Issue RISC-V & BTB project; PDF rebuilt by `.github/workflows/build-resume.yml` on push to `_resume/**`).
+- `_resume/industry_resume.tex` -> `assets/pdf/industry_resume.pdf` (Industry Resume, strictly 1 page; synced with `PROFILE.md` including Dual-Issue RISC-V & BTB, `rCore`, `FreeRTOS`, `RP2350`, and `DE10-Lite FPGA`; PDF rebuilt by `.github/workflows/build-resume.yml` on push to `_resume/**`).
+- `_data/cv.yml` — RenderCV source driving `/cv/` web view (synced with `PROFILE.md` and `academic_cv.tex`).
+- `assets/json/resume.json` — JSON Resume data (synced with `PROFILE.md` and `academic_cv.tex`, `basics.image` pointing to `prof_pic.jpg`).
 - `assets/rendercv/design.yaml`, `assets/rendercv/locale.yaml`, `assets/rendercv/settings.yaml` — RenderCV configuration used by `.github/workflows/render-cv.yml`.
 - `assets/rendercv/rendercv_output/Yi_Ling_CV.pdf`, `assets/rendercv/rendercv_output/Yi_Ling_CV.typ` — RenderCV generated output artifacts.
 
@@ -45,6 +45,7 @@ _Last Updated: 2026-12-05_
 - `_data/repositories.yml` — Lists GitHub user `Leeye1` and repos (`Leeye1/jellyfish-esp32`, `Leeye1/Mini_Kernel`).
 - `_data/socials.yml` — Author social links (`cv_pdf: /assets/pdf/academic_cv.pdf`, `email`, `linkedin_username`).
 - `_data/citations.yml`, `_data/coauthors.yml`, `_data/venues.yml` — Clean empty YAML maps (`{}`).
+- `assets/img/prof_pic.jpg` — Profile portrait displayed on `_pages/about.md` (`https://leeye1.github.io/`).
 - `_posts/2026-12-03-rp2350-memory-contention-dijkstra.md` — Published technical blog post analyzing dual-core memory contention (XIP cache, QMI, DMA) on RP2350 (IL2235 Lab 2B; baselines and cycle units verified).
 - `assets/img/posts/2026-12-03-rp2350-memory-contention-dijkstra/` — Staged RP2350 figures (`fig1-rp2350-bus-memory-architecture.png`, `fig2-rp2350-xip-cache-subsystem.png`, `fig3-rp2350-dma-architecture.png`).
 - `_posts/2026-12-05-riscv-branch-target-prediction.md` — Published technical blog post analyzing 1-bit and 2-bit RISC-V Branch Target Buffers (2–512 entries) on an RV32I 5-stage pipeline (IS2202 Advanced Project on DE10-Lite FPGA with `starfield.bin`: IPC, $F_{\max}$, MIPS throughput, critical path, and logic-cell scaling).

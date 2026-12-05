@@ -1,49 +1,64 @@
-\documentclass[10.5pt,a4paper]{article}
-\usepackage[margin=0.6in]{geometry}
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.55in]{geometry}
 \usepackage[hidelinks]{hyperref}
 \usepackage{enumitem}
 \usepackage{titlesec}
 
 \titleformat{\section}{\normalsize\bfseries\uppercase}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{8pt}{4pt}
-\setlist[itemize]{noitemsep, topsep=2pt, leftmargin=1.4em}
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+\setlist[itemize]{noitemsep, topsep=1.5pt, leftmargin=1.4em}
 \pagenumbering{gobble}
 
 \begin{document}
 
 \begin{center}
-    {\Large \textbf{Yi Ling}} \\[3pt]
+    {\Large \textbf{Yi Ling}} \\[2pt]
     Stockholm, Sweden \quad|\quad
+    \href{mailto:ly1379391339@gmail.com}{ly1379391339@gmail.com} \quad|\quad
     \href{https://leeye1.github.io}{leeye1.github.io} \quad|\quad
-    \href{https://github.com/Leeye1}{github.com/Leeye1}
+    \href{https://github.com/Leeye1}{github.com/Leeye1} \quad|\quad
+    \href{https://www.linkedin.com/in/yi-ling-3501ba278/}{LinkedIn}
 \end{center}
 
 \section{Summary}
-Embedded Systems M.Sc. student at KTH with an Electrical and Computer Engineering background, specializing in Operating Systems, Computer Architecture, Real-Time Control, and Edge AI deployment.
+Embedded Systems M.Sc.\ student at KTH (B.Sc.\ ECE, Sichuan University) focusing on real-time embedded software, RTOS/Embedded Linux, RISC-V RTL design and verification, and robotics middleware integration.
 
 \section{Education}
-\textbf{KTH Royal Institute of Technology} --- M.Sc. in Embedded Systems \hfill Aug 2026 -- 2028 (Expected) \\
-\textbf{Sichuan University} --- B.Sc. in Electrical and Computer Engineering \hfill Jun 2026
+\textbf{KTH Royal Institute of Technology} --- M.Sc. in Embedded Systems \hfill Aug 2026 -- Expected Jun 2028 \\
+\textbf{Sichuan University} --- B.Sc. in Electrical and Computer Engineering (CGPA 3.78/4.00, top 29\%) \hfill Sep 2022 -- Jun 2026
 
 \section{Engineering Experience \& Projects}
-\textbf{Submarine Team --- KTH Robotics Society} \hfill 2026 -- Present
+\textbf{Underwater Robotics Software Integration --- KTH Robotics Society (Submarine Team)} \hfill 2026 -- Present
 \begin{itemize}
-    \item Built end-to-end simulation pipelines connecting Ground Control Station, BlueOS, and ArduSub firmware.
-    \item Architected ROS 2 integration modules for BlueOS to streamline sensor data routing and autonomous control commands.
+    \item Built end-to-end simulation and hardware-in-the-loop pipelines connecting Ground Control Station, BlueOS, and ArduSub firmware.
+    \item Architected ROS 2 integration modules for BlueOS to support deterministic telemetry routing and autonomous control.
 \end{itemize}
 
-\vspace{4pt}
-\textbf{Closed-Loop Embedded Aquaculture Control System} \hfill Apr 2026 -- Jun 2026
+\vspace{3pt}
+\textbf{Dual-Issue Superscalar RISC-V Pipeline \& Branch Target Prediction} \hfill Fall 2026
 \begin{itemize}
-    \item Engineered real-time multi-sensor acquisition (pH, temperature, salinity, dissolved oxygen) and closed-loop actuator control on microcontroller hardware.
-    \item Built local LCD control UI and Node-RED remote monitoring dashboards; benchmarked classical PID/rule-based control against AI-based control policies.
+    \item Designed and verified a dual-issue RV32I pipeline in SystemVerilog (Questa) using DSM and Assume-Guarantee Contracts, achieving up to 1.247$\times$ IPC speedup over single-issue (\texttt{crc32} unrolled: 0.960 $\rightarrow$ 1.197).
+    \item Synthesized 1-bit and 2-bit BTBs (2--512 entries) on a DE10-Lite FPGA in Intel Quartus Prime (\texttt{starfield.bin}), reaching 50.21 MIPS peak throughput at 64 entries (0.908 IPC, 55.30 MHz, 6,007 LCs vs.\ 46.36 MIPS / 61.32 MHz baseline).
+\end{itemize}
+
+\vspace{3pt}
+\textbf{Automated Closed-Loop Smart Aquaculture Prototype (ESP32-S3)} \hfill Apr 2026 -- Jun 2026
+\begin{itemize}
+    \item Engineered real-time multi-sensor acquisition (pH, temperature, salinity, dissolved oxygen) and closed-loop actuator control over RS485/Modbus and ADC on ESP32-S3.
+    \item Built local LCD UI, MQTT telemetry, and Node-RED dashboards; benchmarked classical PID/rule-based baselines against AI-driven regulation strategies.
+\end{itemize}
+
+\vspace{3pt}
+\textbf{rCore Operating System (Rust / RISC-V / QEMU)}
+\begin{itemize}
+    \item Implemented batch execution, preemptive scheduling, a simple file system, and inter-process communication in Rust, C, and RISC-V assembly; validated in QEMU.
 \end{itemize}
 
 \section{Technical Skills}
 \begin{itemize}
     \item \textbf{Languages:} C, C++, Rust, Python, Java, SystemVerilog / Verilog, RISC-V assembly, Bash.
-    \item \textbf{Systems \& Middleware:} Embedded Linux, WSL, ROS / ROS 2, BlueOS, ArduSub, RTOS concepts, QEMU, gem5.
-    \item \textbf{Hardware \& EDA:} Intel Quartus Prime, Questa, STM32CubeMX, Keil, ESP32-S3, Raspberry Pi, Arduino, JTAG.
+    \item \textbf{Systems \& Middleware:} Embedded Linux, WSL, ROS / ROS 2, BlueOS, ArduSub, FreeRTOS, RTOS concepts, QEMU, gem5.
+    \item \textbf{Hardware \& EDA:} Intel Quartus Prime, Questa, DE10-Lite FPGA, STM32CubeMX, Keil, ESP32-S3, RP2350, Raspberry Pi, Arduino, JTAG.
     \item \textbf{Formal \& Workflow:} Assume-Guarantee Contracts, Design Structure Matrix (DSM), Git, GitHub Actions (CI/CD), Docker, Node-RED, MQTT, LaTeX.
 \end{itemize}
 

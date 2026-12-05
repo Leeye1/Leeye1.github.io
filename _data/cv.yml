@@ -12,7 +12,9 @@ cv:
       username: yi-ling-3501ba278
   sections:
     Research Interests:
-      - bullet: Real-time systems, operating systems, computer architecture, hardware/software co-design, and edge AI.
+      - bullet: Real-time systems and timing analysis (WCET/WCRT, task-chain latency, scheduling); heterogeneous computing and real-time GPU scheduling.
+      - bullet: Computer architecture and hardware/software co-design (RISC-V microarchitecture, superscalar pipelines, processing-in-memory).
+      - bullet: Operating systems and formal verification (RTOS, Embedded Linux, model checking with CBMC / UPPAAL, assume-guarantee contracts).
 
     Education:
       - institution: KTH Royal Institute of Technology
@@ -21,19 +23,20 @@ cv:
         start_date: 2026-08
         end_date: present
         location: Stockholm, Sweden
-        summary: Expected graduation in 2028.
+        summary: Expected graduation in June 2028.
         highlights:
-          - Core coursework includes superscalar processor architecture, operating systems, edge AI, and embedded software.
+          - Core coursework includes Superscalar Processor Architecture, Operating Systems, Edge AI, and Embedded Software.
+          - Methods applied include Design Structure Matrix (DSM) and Assume-Guarantee Contracts.
       - institution: Sichuan University
         area: Electrical and Computer Engineering
-        degree: BSc
+        degree: B.Sc.
         start_date: 2022-09
         end_date: 2026-06
         location: Chengdu, China
         highlights:
           - CGPA 3.78/4.00; top 29% in major.
           - "Undergraduate thesis: Traditional and AI Design Comparison: A Case Study on Jellyfish Tank."
-          - Core coursework included digital circuits, data structures and algorithms, embedded processors, computer architecture, and computer networks.
+          - Core coursework included Digital Circuits, Data Structures and Algorithms, Embedded Processors, Computer Architecture, and Computer Networks.
 
     Research and Engineering Experience:
       - company: KTH Robotics Society, Submarine Team
@@ -42,10 +45,16 @@ cv:
         end_date: present
         location: Stockholm, Sweden
         highlights:
-          - Developing integration across a ground control station, ROS 2/BlueOS middleware, and ArduSub flight-controller firmware in simulation and hardware testing.
-          - Exploring ROS 2 integration with BlueOS for deterministic telemetry and control.
+          - Developing simulation and hardware-in-the-loop integration across a Ground Control Station, ROS 2 / BlueOS middleware, and ArduSub flight-controller firmware.
+          - Investigating ROS 2 extensions for BlueOS to support deterministic telemetry and autonomous control.
 
     Selected Projects:
+      - name: Dual-Issue Superscalar RISC-V Pipeline & Branch Target Prediction
+        date: Fall 2026
+        summary: KTH Core Course Project; SystemVerilog, Questa, DE10-Lite FPGA, Intel Quartus Prime.
+        highlights:
+          - Designed and verified a dual-issue superscalar RV32I processor pipeline in SystemVerilog (Questa), applying DSM and Assume-Guarantee Contracts; achieved up to 1.247x IPC gain over single-issue on unrolled benchmarks (crc32 from 0.960 to 1.197).
+          - Implemented and synthesized 1-bit and 2-bit Branch Target Buffers (2-512 entries) on a DE10-Lite FPGA (starfield.bin), reaching 50.21 MIPS peak throughput at 64 entries (0.908 IPC, 55.30 MHz, 6,007 LCs vs. 46.36 MIPS / 61.32 MHz baseline).
       - name: Processing-in-Memory Computer Architecture
         summary: Course project leader; Python, gem5, custom ISA design.
         highlights:
@@ -57,14 +66,14 @@ cv:
         highlights:
           - Implemented batch execution, preemptive scheduling, a simple file system, and inter-process communication.
           - Validated the system in QEMU.
-      - name: Automated Closed-Loop Jellyfish Tank System
+      - name: Automated Closed-Loop Smart Aquaculture Prototype
         date: Apr 2026 - Jun 2026
         start_date: 2026-04
         end_date: 2026-06
-        summary: Undergraduate thesis project; ESP32-S3, embedded C, sensors, and MQTT.
+        summary: Undergraduate thesis project; ESP32-S3, embedded C, RS485/Modbus, ADC, and MQTT.
         highlights:
           - Built real-time monitoring for pH, temperature, salinity, and dissolved oxygen, with closed-loop actuator control and Kreisel flow regulation.
-          - Implemented embedded firmware, a local LCD interface, and telemetry dashboards; compared classical control baselines with AI-driven regulation strategies.
+          - Implemented embedded firmware, a local LCD interface, and Node-RED telemetry dashboards; evaluated classical PID/rule-based baselines against AI-driven regulation strategies.
       - name: Intelligent Waste Classification Bin
         date: Aug 2024 - Dec 2024
         start_date: 2024-08
@@ -102,9 +111,9 @@ cv:
       - label: Languages
         details: C, C++, Rust, Python, Java, SystemVerilog / Verilog, RISC-V assembly, Bash.
       - label: Systems & Middleware
-        details: Embedded Linux, WSL, ROS / ROS 2, BlueOS, ArduSub, RTOS concepts, QEMU, gem5.
+        details: Embedded Linux, WSL, ROS / ROS 2, BlueOS, ArduSub, FreeRTOS, RTOS concepts, QEMU, gem5.
       - label: Hardware & EDA
-        details: Intel Quartus Prime, Questa, STM32CubeMX, Keil, ESP32-S3, Raspberry Pi, Arduino, JTAG debugging.
+        details: Intel Quartus Prime, Questa, DE10-Lite FPGA, STM32CubeMX, Keil, ESP32-S3, RP2350, Raspberry Pi, Arduino, JTAG debugging.
       - label: Formal & Workflow
         details: Assume-Guarantee Contracts, Design Structure Matrix (DSM), Git, GitHub Actions (CI/CD), Docker, Node-RED, MQTT, LaTeX, Zotero (Better BibTeX).
 
